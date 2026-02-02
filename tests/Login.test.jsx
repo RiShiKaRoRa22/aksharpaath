@@ -1,5 +1,5 @@
 import { render, screen, fireEvent } from "@testing-library/react";
-import Login from "../app/login/page";
+import Login from "../app/page";
 import { AuthProvider } from "../app/context/AuthProvider";
 import { useRouter } from 'next/navigation';
 
